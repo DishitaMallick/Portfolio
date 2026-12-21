@@ -36,7 +36,7 @@ const Navbar = () => {
 
       <div className="nav-right">
         <a
-          href="/resumee.pdf"
+          href="/Resume_frontend.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="resume-btn"
