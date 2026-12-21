@@ -77,51 +77,53 @@ const Hero = () => {
           </a>
 
 
+        </motion.div>
+      </motion.div>
 
-          {/* RIGHT CANVAS SKETCHBOOK CARD */}
-          <motion.div
-            className="hero-right"
-            initial={{ opacity: 0, rotate: -2, y: 35 }}
-            animate={{ opacity: 1, rotate: 2, y: 0 }}
-            transition={{ duration: 0.9, delay: 0.5, ease: "easeOut" }}
-          >
-            <div className="sketchbook-canvas">
-              {/* Top-Left Colored Semi-Transparent Washi Tape */}
-              <div className="canvas-washi-tape"></div>
+      {/* RIGHT CANVAS SKETCHBOOK CARD */}
+      <motion.div
+        className="hero-right"
+        initial={{ opacity: 0, rotate: -2, y: 35 }}
+        animate={{ opacity: 1, rotate: 2, y: 0 }}
+        transition={{ duration: 0.9, delay: 0.5, ease: "easeOut" }}
+      >
+        <div className="sketchbook-canvas">
+          {/* Top-Left Colored Semi-Transparent Washi Tape */}
+          <div className="canvas-washi-tape"></div>
 
-              {/* Bottom Right Hand-drawn Star */}
-              <div className="canvas-star-icon">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
-                </svg>
-              </div>
+          {/* Bottom Right Hand-drawn Star */}
+          <div className="canvas-star-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z" />
+            </svg>
+          </div>
 
-              {/* DYNAMIC CHANGING TITLE */}
-              <div className="canvas-title-container">
-                <AnimatePresence mode="wait">
-                  <motion.div
-                    key={titles[currentIndex]}
-                    className="canvas-animated-title-wrap"
-                    initial={{ opacity: 0, y: 16, scale: 0.96 }}
-                    animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, y: -16, scale: 0.96 }}
-                    transition={{ duration: 0.35, ease: "easeInOut" }}
-                  >
-                    <h2 className="canvas-dynamic-heading">
-                      {titles[currentIndex]}
-                    </h2>
-                    <div className="canvas-brush-underline"></div>
-                  </motion.div>
-                </AnimatePresence>
-              </div>
+          {/* DYNAMIC CHANGING TITLE */}
+          <div className="canvas-title-container">
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={titles[currentIndex]}
+                className="canvas-animated-title-wrap"
+                initial={{ opacity: 0, y: 16, scale: 0.96 }}
+                animate={{ opacity: 1, y: 0, scale: 1 }}
+                exit={{ opacity: 0, y: -16, scale: 0.96 }}
+                transition={{ duration: 0.35, ease: "easeInOut" }}
+              >
+                <h2 className="canvas-dynamic-heading">
+                  {titles[currentIndex]}
+                </h2>
+                <div className="canvas-brush-underline"></div>
+              </motion.div>
+            </AnimatePresence>
+          </div>
 
-              <p className="canvas-subtext">
-                building things people use :)
-              </p>
-            </div>
-          </motion.div>
-        </motion.section>
-        );
+          <p className="canvas-subtext">
+            building things people use :)
+          </p>
+        </div>
+      </motion.div>
+    </motion.section>
+  );
 };
 
-        export default Hero;
+export default Hero;
